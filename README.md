@@ -2,6 +2,10 @@
 
 A clean, **fully runnable** CRUD task-management application built with **PHP, Laravel 12, MySQL, Blade, Bootstrap and jQuery** to demonstrate the skills I use as a Junior Laravel Developer.
 
+[![Tests](https://github.com/aadhithan0520/laravel-task-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/aadhithan0520/laravel-task-manager/actions/workflows/tests.yml)
+
+![Laravel Task Manager screenshot](docs/screenshot.png)
+
 ## Features
 
 - Create, read, update and delete tasks
@@ -95,3 +99,7 @@ Open **http://localhost:8000**.
 Portfolio: https://aadhithan0520.github.io
 LinkedIn: https://www.linkedin.com/in/aadhithan0520/
 GitHub: https://github.com/aadhithan0520
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
