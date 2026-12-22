@@ -1,25 +1,25 @@
 # Laravel Task Manager
 
-A clean CRUD task-management application built with **PHP, Laravel, MySQL, Blade, Bootstrap and jQuery** to demonstrate the skills I use as a Junior Laravel Developer.
+A clean CRUD task-management application built with **PHP, Laravel, MySQL, Blade, Bootstrap and jQuery**.
 
 ## Features
 
-- Create, read, update and delete tasks
-- Task status tracking (Pending / In Progress / Completed)
-- Priority levels (Low / Medium / High) with colour badges
-- Search tasks by title
-- Filter tasks by status
-- Form validation with error messages
-- Success flash messages after every action
-- Responsive Bootstrap UI
+- Create, view, edit and delete tasks
+- Search tasks by title or description
+- Filter tasks by status (Pending / In Progress / Completed)
+- Form validation with error messages and old input
+- Pagination
+- Delete confirmation with jQuery
+- Responsive Bootstrap interface
 
 ## Tech Stack
 
 | Layer | Technology |
-|---|---|
-| Backend | PHP, Laravel (MVC) |
-| Database | MySQL, Eloquent ORM, Migrations |
-| Frontend | Blade, HTML, CSS, Bootstrap, JavaScript, jQuery |
+| --- | --- |
+| Backend | PHP, Laravel |
+| Database | MySQL |
+| Views | Blade |
+| Frontend | HTML, CSS, Bootstrap, JavaScript, jQuery |
 
 ## What This Project Shows
 
@@ -30,15 +30,38 @@ A clean CRUD task-management application built with **PHP, Laravel, MySQL, Blade
 - Request validation
 - CRUD operations with MySQL
 
+## Project Structure
+
+```text
+laravel-task-manager/
+├── app/
+│   ├── Http/Controllers/
+│   │   └── TaskController.php
+│   └── Models/
+│       └── Task.php
+├── database/
+│   └── migrations/
+│       └── 2026_12_22_000001_create_tasks_table.php
+├── resources/
+│   └── views/
+│       ├── layouts/
+│       │   └── app.blade.php
+│       └── tasks/
+│           ├── _form.blade.php
+│           ├── create.blade.php
+│           ├── edit.blade.php
+│           └── index.blade.php
+├── routes/
+│   └── web.php
+└── README.md
+```
+
 ## Getting Started
 
+This repository contains the project files (controller, model, migration, Blade views and routes). To run it, copy these files into a fresh Laravel installation at the same paths, then:
+
 ```bash
-git clone https://github.com/aadhithan0520/laravel-task-manager.git
-cd laravel-task-manager
-composer install
-cp .env.example .env
-php artisan key:generate
-# Set your MySQL database details in .env
+# In your Laravel project, set your MySQL database details in .env
 php artisan migrate
 php artisan serve
 ```
@@ -48,5 +71,7 @@ Then open `http://localhost:8000/tasks`.
 ## Author
 
 **Aadhithan M** — PHP Laravel Web Developer, Coimbatore
-Portfolio: https://aadhithan0520.github.io
-LinkedIn: https://www.linkedin.com/in/aadhithan0520/
+
+- Portfolio: https://aadhithan0520.github.io
+- LinkedIn: https://www.linkedin.com/in/aadhithan0520/
+- Email: aadhithan0520@gmail.com
